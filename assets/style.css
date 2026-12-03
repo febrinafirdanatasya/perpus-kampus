@@ -1,0 +1,253 @@
+/* ===== RESET & BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+    padding: 24px;
+    line-height: 1.5;
+}
+
+/* ===== TYPOGRAPHY ===== */
+h1 {
+    font-size: 26px;
+    color: #2c3e50;
+    margin-bottom: 16px;
+    border-bottom: 3px solid #4a90d9;
+    padding-bottom: 8px;
+    display: inline-block;
+}
+
+h2 {
+    font-size: 20px;
+    color: #2c3e50;
+    margin-top: 36px;
+    margin-bottom: 12px;
+    border-left: 4px solid #4a90d9;
+    padding-left: 10px;
+}
+
+/* ===== NAVIGATION LINK ===== */
+.nav-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 8px 16px;
+    background: #2c3e50;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+.nav-link:hover {
+    background: #4a90d9;
+}
+
+/* ===== TABLE ===== */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    margin-bottom: 10px;
+}
+
+th, td {
+    padding: 10px 14px;
+    text-align: left;
+    border-bottom: 1px solid #eaeaea;
+    font-size: 14px;
+}
+
+th {
+    background: #4a90d9;
+    color: #fff;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+tr:nth-child(even) td {
+    background: #f9fbfd;
+}
+
+tr:hover td {
+    background: #eef5fc;
+}
+
+/* ===== STATUS BADGES ===== */
+.status-dipinjam,
+.status-terlambat,
+.status-kembali,
+.status-baik,
+.status-rusak,
+.status-hilang {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    min-width: 80px;
+}
+
+.status-dipinjam {
+    background: #fff3cd;
+    color: #946c00;
+}
+
+.status-terlambat {
+    background: #fde2e1;
+    color: #c0392b;
+}
+
+.status-kembali,
+.status-baik {
+    background: #d9f7e6;
+    color: #1e8449;
+}
+
+.status-rusak {
+    background: #ffe8d6;
+    color: #c0622e;
+}
+
+.status-hilang {
+    background: #e6e6e6;
+    color: #666;
+}
+
+/* ===== FORM (FILTER & INPUT) ===== */
+form {
+    background: #fff;
+    padding: 14px 18px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    margin-bottom: 16px;
+}
+
+form.inline-filter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #2c3e50;
+}
+
+select, input[type="date"], input[type="text"], input[type="number"] {
+    padding: 7px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-top: 4px;
+    width: 100%;
+    max-width: 320px;
+}
+
+select:focus, input:focus {
+    outline: none;
+    border-color: #4a90d9;
+    box-shadow: 0 0 0 2px rgba(74,144,217,0.2);
+}
+
+/* ===== BUTTONS ===== */
+button, .btn {
+    display: inline-block;
+    padding: 8px 18px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+button:hover, .btn:hover {
+    opacity: 0.85;
+}
+
+.btn-add {
+    background: #28a745;
+    color: #fff;
+}
+
+.btn-edit {
+    background: #ffc107;
+    color: #000;
+}
+
+.btn-hapus {
+    background: #dc3545;
+    color: #fff;
+}
+
+button[type="submit"] {
+    background: #4a90d9;
+    color: #fff;
+    margin-top: 16px;
+}
+
+/* ===== INFO TEXT ===== */
+.info {
+    color: #888;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* ===== READONLY FIELD (edit form) ===== */
+.readonly {
+    background: #f0f3f6;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    margin-top: 4px;
+    max-width: 320px;
+}
+
+/* ===== SUMMARY CARDS (opsional - lihat catatan di bawah) ===== */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 14px;
+    margin-bottom: 10px;
+}
+
+.card {
+    background: #fff;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.card .label {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 6px;
+}
+
+.card .value {
+    font-size: 24px;
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+/* ===== ACTION CELL ===== */
+td a + a {
+    margin-left: 6px;
+}
